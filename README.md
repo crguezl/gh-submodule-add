@@ -17,8 +17,14 @@ gh extension install gh-cli-for-education/gh-submodule-add
 
 ## Requirements
 
-Node.js has to be installed.
-To have fzf installed is convenient but not essential.
+Node.js has to be installed. Parallel cloning uses the bundled `concurrently` package.
+Install `fzf` for interactive selection. To run without it, specify the organization
+with `--org` and select repositories with `--csr`, `--file`, or a search query other
+than `.`.
+
+```bash
+gh submodule-add --org my-org --csr repo-one,repo-two
+```
 
 ## Usage
 
