@@ -20,6 +20,15 @@ gh extension install gh-cli-for-education/gh-submodule-add
 Node.js has to be installed.
 To have fzf installed is convenient but not essential.
 
+### GitHub authentication
+
+Run `gh auth login` before using the extension. It uses GitHub CLI for API access
+and leaves credential storage to `gh`. In Gitpod, sign in from the workspace
+terminal after it starts.
+
+For HTTPS clones of private repositories, run `gh auth setup-git` after signing
+in so Git can use your GitHub CLI credentials.
+
 ## Usage
 
 ```
